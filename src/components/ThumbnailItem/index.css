@@ -1,0 +1,10 @@
+li button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+li img {
+  width: 120px;
+  border-radius: 8px;
+}

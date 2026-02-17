@@ -1,0 +1,17 @@
+.tab-btn {
+  background-color: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.active-tab {
+  background-color: transparent;
+  border: none;
+  color: #fec653;
+  font-size: 16px;
+  font-weight: bold;
+  border-bottom: 2px solid #fec653;
+  cursor: pointer;
+}

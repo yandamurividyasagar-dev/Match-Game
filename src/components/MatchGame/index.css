@@ -1,0 +1,148 @@
+.app-bg {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/match-game-bg.png');
+  min-height: 100vh;
+  background-size: cover;
+  font-family: Roboto;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #2c0e3a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  height: 40px;
+}
+
+/* Right side items */
+.nav-items {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Score */
+.score-container {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.score-label,
+.score-value {
+  margin: 0;
+}
+
+/* Timer */
+.timer-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #fec653;
+  font-weight: bold;
+}
+
+.timer-icon {
+  width: 18px;
+}
+
+.timer-text {
+  margin: 0;
+}
+
+/* GAME BODY */
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.match-image {
+  width: 400px;
+  border-radius: 10px;
+}
+
+.tabs-container {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+  margin: 20px 0;
+  gap: 20px;
+}
+
+.thumbnails-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style-type: none;
+  padding: 0;
+  gap: 15px;
+}
+
+/* SCORE CARD */
+/* SCORE CARD CONTAINER */
+.score-card {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/match-game-score-card-lg-bg.png');
+  background-size: cover;
+  width: 380px;
+  padding: 30px 20px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-align: center;
+}
+
+/* Trophy image */
+.score-card img {
+  width: 110px;
+  margin-bottom: 10px;
+}
+
+/* "Your Score" text */
+.score-card p {
+  margin: 6px 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Score number */
+.score-card h1,
+.score-card p:last-of-type {
+  font-size: 32px;
+  margin: 8px 0 20px;
+}
+.Score {
+  padding-top: 50px;
+}
+
+/* Play Again button */
+.score-card button {
+  background-color: #fec653;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Reset icon */
+.score-card button img {
+  width: 18px;
+}
